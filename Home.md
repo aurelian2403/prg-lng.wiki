@@ -12,3 +12,12 @@ C programming:
 [C Programming Language sites](https://sites.google.com/view/prg-lng/c)
 
 [C Programming Language blogs](https://prg-lngs.blogspot.com/p/c.html)
+
+
+***
+
+C++ programming:
+
+[C++ Programming Language sites](https://sites.google.com/view/prg-lng/cpp)
+
+[C++ Programming Language blogs](https://prg-lngs.blogspot.com/p/cpp.html)
