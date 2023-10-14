@@ -1,5 +1,8 @@
 Tutorial like examples and exercises from known books of programming
 
 [Programming Languages site](https://sites.google.com/view/prg-lng/)
-
 [Programming Languages blog](https://prg-lngs.blogspot.com/)
+
+C programming:
+[C Programming Language sites](https://sites.google.com/view/prg-lng/c)
+[C Programming Language blogs](https://prg-lngs.blogspot.com/p/c.html)
